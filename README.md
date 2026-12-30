@@ -1,8 +1,8 @@
 ![R (2)](https://github.com/Azumi67/PrivateIP-Tunnel/assets/119934376/a064577c-9302-4f43-b3bf-3d4f84245a6f)
-
-<h3>Forked by Majidyakooza</h3>
-<b>نام پروژه :  Geneve | anycast | 6TO4 | GRE | GRE6 | IP6IP6 | SIT | Erspan + IPsec- <b>چندین سرور ایران و خارج
 ---------------------------------------------------------------
+<h3>Forked by Majidyakooza</h3>
+<b>نام پروژه :  Geneve | anycast | 6TO4 | GRE | GRE6 | IP6IP6 | SIT | Erspan + IPsec- چندین سرور ایران و خارج<b>
+
 ----------------------------------
 
 **روش لوکال l2tp اضافه شد**(به قسمت مولتی روش l2tp مراجعه کنید)
