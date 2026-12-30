@@ -2469,8 +2469,7 @@ apt install python3 python3-pip curl -y &&
 pip3 install colorama netifaces &&
 python3 <(curl -Ls https://raw.githubusercontent.com/majidyakooza/majid002/main/fixed_ipip.py)
 ```
-```
----------------------------------------------
+
 
 
 
